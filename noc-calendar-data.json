@@ -2206,15 +2206,15 @@
     },
     "2026-12-14": {
       "early": {
-        "name": "Dan Baker",
-        "email": "dan.baker1@ringcentral.com",
+        "name": "Alexandra Hock",
+        "email": "alexandra.hock@ringcentral.com",
         "schedule": {
           "sun": "OFF",
-          "mon": "07:00-15:00",
-          "tue": "07:00-15:00",
-          "wed": "07:00-15:00",
-          "thu": "07:00-15:00",
-          "fri": "07:00-15:00",
+          "mon": "05:00-14:00",
+          "tue": "05:00-14:00",
+          "wed": "05:00-14:00",
+          "thu": "05:00-14:00",
+          "fri": "05:00-14:00",
           "sat": "OFF"
         },
         "shift": "early"
