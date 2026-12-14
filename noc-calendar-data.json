@@ -4857,20 +4857,6 @@
       "shift": "early"
     },
     {
-      "name": "Tim Arnott",
-      "email": "tim.arnott@ringcentral.com",
-      "schedule": {
-        "sun": "OFF",
-        "mon": "06:00-15:00",
-        "tue": "06:00-15:00",
-        "wed": "06:00-15:00",
-        "thu": "06:00-15:00",
-        "fri": "06:00-15:00",
-        "sat": "OFF"
-      },
-      "shift": "early"
-    },
-    {
       "name": "Tomislav Vranjes",
       "email": "tomislav.vranjes@ringcentral.com",
       "schedule": {
